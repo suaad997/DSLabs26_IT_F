@@ -52,7 +52,33 @@ public E removeFirst(){
 public E removeLast(){
         return remove(trailer.getPrev());
     }
+public void display(){
+   if (isEmpty())return;
+   else {
+       Node<E> temp=header.getNext();
+       System.out.print("null<--header<-->");
+       while (temp!=trailer){
+           System.out.print(temp.getData()+"<-->");
+           temp=temp.getNext();
+       }
+       System.out.println("trailer-->null");
 
+   }
+
+}
+
+    public void display2() {
+        if (isEmpty()) return;
+        else {
+            Node<E> temp = header.getNext();
+
+            while (temp != trailer) {
+                System.out.println(temp.getData());
+                temp = temp.getNext();
+            }
+
+        }
+    }
 
 
 
